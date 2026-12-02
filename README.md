@@ -47,7 +47,7 @@ Pushes to `main` deploy automatically to GitHub Pages.
 
 ## Further reading
 
-Architecture, system internals and implementation details are in [DESIGN.md](DESIGN.md).
+Architecture, system internals and implementation details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
