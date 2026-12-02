@@ -19,7 +19,7 @@
  *   Loaded by index.html as <script type="module" src="/src/main.ts">; runs once on page load. Nothing imports it.
  *
  * Important:
- *   - Startup order matters (see DESIGN.md §2): the animation loop must be running and one frame rendered before the
+ *   - Startup order matters (see CONTRIBUTING.md §2): the animation loop must be running and one frame rendered before the
  *     splash is revealed; compileAsync must target postFX.sceneTarget so the programs warmed are the ones used.
  *   - Tier detection and renderer creation run at module level, outside the startup try/catch.
  *   - rebuild() calls are chained because Planet.build awaits GPU bakes; concurrent builds would duplicate meshes.
